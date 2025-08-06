@@ -8,31 +8,31 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-        /* Custom styles to match Arcane's aesthetic */
+        /* Estilos personalizados para el tema de Arcane */
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #0d0c1d; /* Dark background */
-            color: #e0e0e0; /* Light grey text */
-            overflow-x: hidden; /* Prevent horizontal scroll */
+            background-color: #0d0c1d; /* Fondo oscuro */
+            color: #e0e0e0; /* Texto gris claro */
+            overflow-x: hidden; /* Evitar el scroll horizontal */
         }
 
-        /* Custom colors for Arcane theme */
+        /* Colores personalizados para el tema de Arcane */
         .bg-arcane-dark { background-color: #0d0c1d; }
         .bg-arcane-purple { background-color: #5a2d82; }
         .text-arcane-purple { color: #8e44ad; }
         .text-arcane-blue { color: #4a90e2; }
         .border-arcane-blue { border-color: #4a90e2; }
-        .shadow-arcane-glow { box-shadow: 0 0 15px rgba(142, 68, 173, 0.7); } /* Purple glow */
-        .shadow-arcane-blue-glow { box-shadow: 0 0 15px rgba(74, 144, 226, 0.7); } /* Blue glow */
+        .shadow-arcane-glow { box-shadow: 0 0 15px rgba(142, 68, 173, 0.7); } /* Brillo púrpura */
+        .shadow-arcane-blue-glow { box-shadow: 0 0 15px rgba(74, 144, 226, 0.7); } /* Brillo azul */
 
-        /* Custom font for titles - similar to the image */
+        /* Fuente personalizada para títulos - similar a la imagen */
         .font-arcane-title {
-            font-family: 'Impact', sans-serif; /* A strong, condensed font */
+            font-family: 'Impact', sans-serif; /* Una fuente fuerte y condensada */
             letter-spacing: 0.05em;
             text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
         }
 
-        /* Neon text effect */
+        /* Efecto de texto neón */
         .text-neon-purple {
             color: #8e44ad;
             text-shadow: 0 0 5px #8e44ad, 0 0 10px #8e44ad, 0 0 20px #8e44ad, 0 0 40px #8e44ad;
@@ -42,18 +42,17 @@
             text-shadow: 0 0 5px #4a90e2, 0 0 10px #4a90e2, 0 0 20px #4a90e2, 0 0 40px #4a90e2;
         }
 
-        /* Hero background will now be managed by carousel images */
+        /* El fondo del héroe ahora será manejado por imágenes del carrusel */
         .hero-background {
-            /* No background-image here, it's handled by JS carousel */
-            background-color: #0d0c1d; /* Fallback color */
+            background-color: #0d0c1d; /* Color de reserva */
         }
 
-        /* NEW: Purple overlay for hero section */
+        /* NUEVO: Superposición púrpura para la sección del héroe */
         .hero-overlay-purple {
-            background-color: rgba(90, 45, 130, 0.4); /* Arcane Purple with 70% opacity */
+            background-color: rgba(90, 45, 130, 0.4); /* Púrpura de Arcane con 70% de opacidad */
         }
 
-        /* Specific styling for dotted lines (can be done with SVG or pseudo-elements) */
+        /* Estilo específico para líneas punteadas (se puede hacer con SVG o pseudo-elementos) */
         .dotted-line-container {
             position: relative;
         }
@@ -72,7 +71,7 @@
             transform: translateX(-50%);
         }
 
-        /* Card hover effects */
+        /* Efectos de hover en tarjetas */
         .card-hover-effect {
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
@@ -81,7 +80,7 @@
             box-shadow: 0 10px 20px rgba(74, 144, 226, 0.5);
         }
 
-        /* Responsive images for sections */
+        /* Imágenes responsivas para secciones */
         .section-image {
             width: 100%;
             height: auto;
@@ -89,7 +88,7 @@
             border-radius: 0.75rem; /* rounded-xl */
         }
 
-        /* Jinx title pulse animation */
+        /* Animación de pulso para el título de Jinx */
         @keyframes pulse-glow {
             0% { text-shadow: 0 0 5px #8e44ad, 0 0 10px #8e44ad, 0 0 20px #8e44ad, 0 0 40px #8e44ad; }
             50% { text-shadow: 0 0 10px #8e44ad, 0 0 20px #8e44ad, 0 0 30px #8e44ad, 0 0 60px #8e44ad, 0 0 80px #8e44ad; }
@@ -99,7 +98,7 @@
             animation: pulse-glow 3s infinite alternate;
         }
 
-        /* Modal specific styles */
+        /* Estilos específicos para el modal */
         .modal-overlay {
             position: fixed;
             top: 0;
@@ -115,10 +114,10 @@
         }
 
         .modal-content {
-            background-color: #1a1a2e; /* Darker background for modal */
+            background-color: #1a1a2e; /* Fondo más oscuro para el modal */
             padding: 2.5rem;
             border-radius: 1rem;
-            box-shadow: 0 0 30px rgba(142, 68, 173, 0.8); /* Stronger purple glow */
+            box-shadow: 0 0 30px rgba(142, 68, 173, 0.8); /* Brillo púrpura más fuerte */
             position: relative;
             max-width: 90%;
             width: 500px;
@@ -142,7 +141,7 @@
         }
 
         .platform-logo {
-            width: 80px; /* Adjust size as needed */
+            width: 80px; /* Ajustar tamaño según sea necesario */
             height: auto;
             margin: 1rem;
             transition: transform 0.3s ease;
@@ -154,7 +153,7 @@
 </head>
 <body class="bg-arcane-dark">
 
-    <!-- Header / Navigation -->
+    <!-- Encabezado / Navegación -->
     <header class="fixed top-0 left-0 w-full z-50 p-4 flex justify-between items-center bg-arcane-dark bg-opacity-80 backdrop-blur-sm rounded-b-xl border-b border-arcane-blue shadow-lg">
         <div class="flex items-center space-x-8">
             <!-- Logo -->
@@ -162,7 +161,7 @@
                 <div class="text-3xl font-extrabold text-arcane-blue rounded-full p-2 border-2 border-arcane-blue group-hover:scale-110 transition-transform duration-300">J</div>
                 <span class="text-2xl font-bold text-white group-hover:text-arcane-blue transition-colors duration-300 hidden md:block">JINX</span>
             </a>
-            <!-- Navigation Links -->
+            <!-- Enlaces de navegación -->
             <nav>
                 <ul class="flex space-x-8 text-lg font-medium">
                     <li><a href="#timeline" class="text-white hover:text-arcane-blue transition-all duration-300 transform hover:scale-105">LÍNEA TEMPORAL</a></li>
@@ -172,42 +171,41 @@
             </nav>
         </div>
         <div class="flex items-center space-x-6">
-            <!-- Search Icon -->
+            <!-- Icono de búsqueda -->
             <button class="text-arcane-blue hover:text-white transition-colors duration-300 transform hover:scale-110">
                 <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
             </button>
-            <!-- Chat Icon -->
+            <!-- Icono de chat -->
             <button class="text-arcane-blue hover:text-white transition-colors duration-300 transform hover:scale-110">
                 <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
             </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Sección principal (Hero) -->
     <section id="about" class="relative hero-background min-h-screen flex flex-col justify-center items-center text-center p-8 overflow-hidden rounded-b-xl pt-24">
-        <!-- Carousel Images Container -->
+        <!-- Contenedor de imágenes del carrusel -->
         <div id="carousel-images" class="absolute inset-0 w-full h-full">
-            <!-- IMPORTANT: Replace these placeholder URLs with your actual image paths -->
-            <!-- Example: <img src="../Img/grande/jinx_hero_1.jpg" alt="Jinx Hero Image 1" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100"> -->
-            <img src="../Img/pequeño/1194219.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/jinx-pink-aesthetic-3840x2160-20141.jpg" alt="Jinx Hero Image 1" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100">
-            <img src="../Img/pequeño/vi-lol-arcane-3840x2160-18378.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/jinx-graffiti-3840x2160-19975.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/jinx-arcane-league-3840x2160-18369.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/1380782.jpg" alt="Jinx Hero Image 3" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/1197981.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/1190662.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/jinx-poster-arcane-3840x2160-19991.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/1193325.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
-            <img src="../Img/pequeño/1218961.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <!-- Reemplaza estas URLs de marcador de posición con tus rutas de imagen reales -->
+            <img src="Img/pequeño/1194219.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/jinx-pink-aesthetic-3840x2160-20141.jpg" alt="Jinx Hero Image 1" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100">
+            <img src="Img/pequeño/vi-lol-arcane-3840x2160-18378.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/jinx-graffiti-3840x2160-19975.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/jinx-arcane-league-3840x2160-18369.jpg" alt="Jinx Hero Image 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/1380782.jpg" alt="Jinx Hero Image 3" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/1197981.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/1190662.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/jinx-poster-arcane-3840x2160-19991.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/1193325.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            <img src="Img/pequeño/1218961.jpg" alt="Jinx Hero Image 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
         </div>
 
-        <!-- Overlay for better text readability and diffused image effect -->
+        <!-- Superposición para una mejor legibilidad del texto y efecto de imagen difuminada -->
         <div class="absolute inset-0 hero-overlay-purple z-10"></div>
 
-        <!-- Content (Titles, Text, Buttons) -->
+        <!-- Contenido (Títulos, texto, botones) -->
         <div class="relative z-20 max-w-5xl mx-auto">
-            <!-- "ABOUT" text as seen in the reference image -->
+            <!-- Texto "ABOUT" como se ve en la imagen de referencia -->
             <p class="text-xl md:text-2xl text-arcane-blue font-semibold mb-4 uppercase tracking-widest">ABOUT</p>
             <h1 class="font-arcane-title text-8xl md:text-9xl lg:text-[12rem] text-white leading-none mb-6 text-neon-purple animate-pulse-glow">JINX</h1>
             <p class="text-xl md:text-2xl text-white mb-10 max-w-3xl mx-auto">La protagonista de esta historia, y también el centro de todos los problemas en Piltover.</p>
@@ -218,7 +216,7 @@
         </div>
     </section>
 
-    <!-- Timeline / Synopsis Section -->
+    <!-- Sección de línea de tiempo / sinopsis -->
     <section id="timeline" class="py-16 px-4 md:px-8 bg-arcane-dark relative">
         <div class="max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row justify-between items-center mb-12">
@@ -227,48 +225,44 @@
             </div>
 
             <div class="relative grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 lg:gap-20 justify-items-center dotted-line-container">
-                <!-- Card 1: Inicios -->
+                <!-- Tarjeta 1: Inicios -->
                 <div class="bg-gray-900 rounded-xl p-6 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm">
-                    <a href="Component/Template/TemplateDescription.html"></a>
-                    <img src="../Img/mediano/Powder (2).jpg" alt="Jinx Inicios" class="section-image mb-4">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600  mb-2"> <a href="Component/Template/TemplateDescription.html">INICIOS</a></h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/mediano/Powder (2).jpg" alt="Jinx Inicios" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">INICIOS</h4>
+                    </a>
                     <p class="text-sm text-gray-400">Desde pequeña, Powder fue una niña asustadiza y torpe, siempre a la sombra de su hermana Vi. Sus intentos de ayudar a menudo terminaban en desastre, lo que la llevó a sentirse inútil.</p>
                 </div>
 
-                <!-- Card 2: Recuerdos -->
+                <!-- Tarjeta 2: Recuerdos -->
                 <div class="bg-gray-900 rounded-xl p-6 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm">
-                    <img src="../Img/mediano/jinx29.jpg" alt="Jinx Recuerdos" class="section-image mb-4">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2"> <a href="Component/Template/TemplateDescription.html">
-
-                        RECUERDOS
-                    </a> 
-                </h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/mediano/jinx29.jpg" alt="Jinx Recuerdos" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">RECUERDOS</h4>
+                    </a>
                     <p class="text-sm text-gray-400">La tragedia de la explosión y la aparente "traición" de Vi la sumieron en un abismo de locura y resentimiento, transformándola en la caótica Jinx que conocemos.</p>
                 </div>
 
-                <!-- Card 3: Venganza -->
+                <!-- Tarjeta 3: Venganza -->
                 <div class="bg-gray-900 rounded-xl p-6 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm">
-                    <img src="../Img/grande/jinx26.jpg" alt="Jinx Venganza" class="section-image mb-4 ">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600  mb-2">
-                        <a href="Component/Template/TemplateDescription.html">
-
-                            VENGANZA
-                        </a>
-                    </h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/grande/jinx26.jpg" alt="Jinx Venganza" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">VENGANZA</h4>
+                    </a>
                     <p class="text-sm text-gray-400">Impulsada por sus demonios internos y el deseo de hacer pagar a Piltover, Jinx desata el caos, buscando su propia forma retorcida de justicia y reconocimiento.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Character Features Section -->
+    <!-- Sección de características del personaje -->
     <section id="character" class="py-16 px-4 md:px-8 bg-arcane-dark">
         <div class="max-w-6xl mx-auto">
             <h2 class="text-4xl font-bold text-neon-purple font-arcane-title text-center mb-12">CARACTERÍSTICAS DEL PERSONAJE</h2>
 
             <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
                 <div class="lg:w-1/2 mb-8 lg:mb-0">
-                    <img src="../Img/grande/jinx24.jpg" alt="Jinx Character" class="section-image shadow-arcane-blue-glow">
+                    <img src="Img/grande/jinx24.jpg" alt="Jinx Character" class="section-image shadow-arcane-blue-glow">
                 </div>
                 <div class="lg:w-1/2 bg-gray-900 rounded-xl p-8 shadow-lg border border-arcane-blue">
                     <ul class="space-y-6 text-lg">
@@ -294,7 +288,7 @@
         </div>
     </section>
 
-    <!-- Exclusive Content Section -->
+    <!-- Sección de contenido exclusivo -->
     <section id="content" class="py-16 px-4 md:px-8 bg-arcane-dark relative">
         <div class="max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row justify-between items-center mb-12">
@@ -304,15 +298,12 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
-                <!-- Content Card 1: Miedos -->
+                <!-- Tarjeta de contenido 1: Miedos -->
                 <div class="relative bg-gray-900 rounded-xl p-4 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm overflow-hidden">
-                    <img src="../Img/mediano/jinx7.jpg" alt="Jinx Miedos" class="section-image mb-4">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600  mb-2">
-                        <a href="Component/Template/TemplateDescription.html">
-
-                            MIEDOS
-                        </a>
-                    </h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/mediano/jinx7.jpg" alt="Jinx Miedos" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">MIEDOS</h4>
+                    </a>
                     <p class="text-sm text-gray-400">Explora los miedos más profundos de Jinx y cómo la han moldeado.</p>
                     <div class="m-4">
                         <div class="absolute top-4 right-4 bg-arcane-purple text-white text-xs px-3 py-1 rounded-full font-semibold">NUEVO</div>
@@ -320,15 +311,12 @@
                     </div>
                 </div>
 
-                <!-- Content Card 2: Cambios -->
+                <!-- Tarjeta de contenido 2: Cambios -->
                 <div class="relative bg-gray-900 rounded-xl p-4 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm overflow-hidden">
-                    <img src="../Img/mediano/jinx27.jpg" alt="Jinx Cambios" class="section-image mb-4">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600  mb-2">
-                        <a href="Component/Template/TemplateDescription.html">
-
-                            CAMBIOS
-                        </a>
-                    </h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/mediano/jinx27.jpg" alt="Jinx Cambios" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">CAMBIOS</h4>
+                    </a>
                     <p class="text-sm text-gray-400">Un vistazo a la transformación de Powder en Jinx.</p>
                     <div class="m-4">
                         <div class="absolute top-4 right-4 bg-arcane-purple text-white text-xs px-3 py-1 rounded-full font-semibold">NUEVO</div>
@@ -336,15 +324,12 @@
                     </div>
                 </div>
 
-                <!-- Content Card 3: Ida -->
+                <!-- Tarjeta de contenido 3: Ida -->
                 <div class="relative bg-gray-900 rounded-xl p-4 text-center card-hover-effect shadow-lg border border-arcane-purple w-full max-w-sm overflow-hidden">
-                    <img src="../Img/mediano/jinx28.jpg" alt="Jinx Ida" class="section-image mb-4">
-                    <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600  mb-2">
-                        <a href="Component/Template/TemplateDescription.html">
-
-                            IDA
-                        </a>
-                    </h4>
+                    <a href="Component/Template/TemplateDescription.html">
+                        <img src="Img/mediano/jinx28.jpg" alt="Jinx Ida" class="section-image mb-4">
+                        <h4 class="text-xl font-bold text-arcane-blue hover:text-blue-600 mb-2">IDA</h4>
+                    </a>
                     <p class="text-sm text-gray-400">El camino de Jinx hacia la anarquía y su destino.</p>
                     <div class="m-4">
                         <div class="absolute top-4 right-4 bg-arcane-purple text-white text-xs px-3 py-1 rounded-full font-semibold">EDICIÓN LIMITADA</div>
@@ -355,37 +340,34 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Pie de página -->
     <footer class="bg-arcane-dark py-8 px-4 md:px-8 text-center text-gray-500 text-sm rounded-t-xl">
         <div class="max-w-6xl mx-auto">
             <p class="mb-4">&copy; 2023 Wolves Club Studio, original production. &copy;2019 Original Arcane Serie. Riot Games Corporation. Todos los derechos reservados.</p>
             <div class="flex justify-center items-center space-x-4">
-                <!-- Placeholder for logos -->
+                <!-- Marcador de posición para logotipos -->
                 <div class="text-2xl font-bold text-white">WC</div>
                 <div class="text-2xl font-bold text-white">ARCANE</div>
             </div>
         </div>
     </footer>
 
-    <!-- Platform Modal -->
+    <!-- Modal de la plataforma -->
     <div id="platform-modal" class="modal-overlay hidden">
         <div class="modal-content">
             <button class="modal-close-button" onclick="closeModal()">×</button>
             <h3 class="text-3xl font-bold text-neon-purple font-arcane-title mb-8">VER ARCANE EN:</h3>
             <div class="flex flex-wrap justify-center items-center gap-6 ">
                 <a href="https://www.netflix.com/title/81039371" target="_blank" class="block">
-                    <div class="rounded-full " >
-
-                        <img class="rounded-full "   src="https://images.ctfassets.net/4cd45et68cgf/Rx83JoRDMkYNlMC9MKzcB/2b14d5a59fc3937afd3f03191e19502d/Netflix-Symbol.png?w=700&h=456" alt="Netflix Logo" class="platform-logo">
-                    </div>
+                    <img class="rounded-full" src="https://images.ctfassets.net/4cd45et68cgf/Rx83JoRDMkYNlMC9MKzcB/2b14d5a59fc3937afd3f03191e19502d/Netflix-Symbol.png?w=700&h=456" alt="Netflix Logo" class="platform-logo">
                 </a>
-                <a href="../Img/logos/906d231cbaff55c77fb97191592e1c76.jpg" target="_blank" class="block">
-                    <img class="rounded-full " src="https://placehold.co/100x100/000000/FFFFFF?text=Riot+Games" alt="Riot Games Logo" class="platform-logo">
+                <a href="https://www.riotgames.com/es" target="_blank" class="block">
+                    <img class="rounded-full" src="https://placehold.co/100x100/000000/FFFFFF?text=Riot+Games" alt="Riot Games Logo" class="platform-logo">
                 </a>
                 <a href="https://www.citypng.com/public/uploads/preview/amazon-prime-ios-app-icon-701751695133984u2yuon8nlu.png" target="_blank" class="block">
-                    <img class="rounded-full " src="https://placehold.co/100x100/00A8E1/FFFFFF?text=Prime+Video" alt="Amazon Prime Video Logo" class="platform-logo">
+                    <img class="rounded-full" src="https://placehold.co/100x100/00A8E1/FFFFFF?text=Prime+Video" alt="Amazon Prime Video Logo" class="platform-logo">
                 </a>
-                <!-- Add more platform logos as needed -->
+                <!-- Agrega más logotipos de plataformas según sea necesario -->
             </div>
         </div>
     </div>
@@ -396,7 +378,7 @@
             const images = carouselImagesContainer.querySelectorAll('img');
             let currentIndex = 0;
 
-            // Function to show the current image and hide others
+            // Función para mostrar la imagen actual y ocultar las demás
             const showImage = (index) => {
                 images.forEach((img, i) => {
                     if (i === index) {
@@ -409,33 +391,33 @@
                 });
             };
 
-            // Function to advance to the next image
+            // Función para avanzar a la siguiente imagen
             const showNextImage = () => {
                 currentIndex = (currentIndex + 1) % images.length;
                 showImage(currentIndex);
             };
 
-            // Initialize the carousel by showing the first image
+            // Inicializar el carrusel mostrando la primera imagen
             showImage(currentIndex);
 
-            // Set interval for automatic sliding
-            setInterval(showNextImage, 16000); // Change image every 4 seconds (4000ms)
+            // Establecer el intervalo para el deslizamiento automático
+            setInterval(showNextImage, 4000); // Cambiar la imagen cada 4 segundos (4000ms)
         });
 
-        // Modal functions
+        // Funciones del modal
         const platformModal = document.getElementById('platform-modal');
 
         function openModal() {
             platformModal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden'; // Prevent scrolling when modal is open
+            document.body.style.overflow = 'hidden'; // Evitar el scroll cuando el modal está abierto
         }
 
         function closeModal() {
             platformModal.classList.add('hidden');
-            document.body.style.overflow = ''; // Restore scrolling
+            document.body.style.overflow = ''; // Restaurar el scroll
         }
 
-        // Close modal if clicking outside the content
+        // Cerrar el modal si se hace clic fuera del contenido
         platformModal.addEventListener('click', (event) => {
             if (event.target === platformModal) {
                 closeModal();
